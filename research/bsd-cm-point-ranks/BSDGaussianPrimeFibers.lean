@@ -252,7 +252,7 @@ namespace IsDedekindDomain.HeightOneSpectrum
 variable {B C : Type*} [CommRing B] [IsDedekindDomain B] [CommRing C] [IsDedekindDomain C]
  
 
-def comapOfNeBot (ψ : B →+* C) (w : HeightOneSpectrum C) (hne : w.asIdeal.comap ψ ≠ ⊥) :
+private def comapOfNeBot (ψ : B →+* C) (w : HeightOneSpectrum C) (hne : w.asIdeal.comap ψ ≠ ⊥) :
     HeightOneSpectrum B where
   asIdeal := w.asIdeal.comap ψ
   isPrime := w.isPrime.comap ψ
@@ -261,7 +261,7 @@ variable {L N : Type*} [Field L] [Algebra B L] [IsFractionRing B L]
   [Field N] [Algebra C N] [IsFractionRing C N]
  
 
-theorem comap_maximalIdeal_adicCompletionIntegers (v : HeightOneSpectrum R) :
+private theorem comap_maximalIdeal_adicCompletionIntegers (v : HeightOneSpectrum R) :
     (IsLocalRing.maximalIdeal (v.adicCompletionIntegers K)).comap
       (algebraMap R (v.adicCompletionIntegers K)) = v.asIdeal := by
   ext x
