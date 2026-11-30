@@ -1,0 +1,8 @@
+import Cap17ModularResult85037e31
+import Seven257OracleWrapper
+import Seven257Oc1f1c983177
+import Seed257MergedPart29
+/-! Composition of the two finite gaps with the merged components from @intellicoins1 and @yhay81. -/
+theorem Seed257ParentAssembly.four_divides : OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H1_R3_H3_R1_H4_R1.H3 := OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H1_R3_H3_R1_H4_R1_H3_R1.main Cap17Local.seed17 (CapacityFrontier.from_closed CapacityFrontier.h711)
+theorem Seed257ParentAssembly.held : OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H1_R3_H3_R1.H4 := OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H1_R3_H3_R1_H4_R1.main SevenComponents.component_input Seed257ParentAssembly.mergedH2 Seed257ParentAssembly.four_divides
+#print axioms Seed257ParentAssembly.held
