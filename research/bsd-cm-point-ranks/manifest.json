@@ -1,0 +1,108 @@
+{
+  "root_module": "BSDCMResults",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "modules": [
+    {
+      "module": "BSDCMParity",
+      "source": "BSDCMParity.lean",
+      "sha256": "2e51c314f13dd3034f42148de59f1a46d4f10edf843f8a4929c06c7b82796c1f"
+    },
+    {
+      "module": "BSDMordellWeil0",
+      "source": "BSDMordellWeil0.lean",
+      "sha256": "900fb3253cb717f26d36a975cb3dc2d100e25d9018c3be035679c398d5e5e0b9"
+    },
+    {
+      "module": "BSDMordellWeil1",
+      "source": "BSDMordellWeil1.lean",
+      "sha256": "942c1ccd6a8fe177afd967b781187f48594932677dac99ec963f34e1b72905a3"
+    },
+    {
+      "module": "BSDMordellWeil2",
+      "source": "BSDMordellWeil2.lean",
+      "sha256": "8bd89aea739744954989006a921747468ab2e87ac89dae1e14e0c3eeae585855"
+    },
+    {
+      "module": "BSDMordellWeil3",
+      "source": "BSDMordellWeil3.lean",
+      "sha256": "473e920c7cc2f0624109803abd8098e195080b758762cb7e1755eee0e88a1ef0"
+    },
+    {
+      "module": "BSDMordellWeil4",
+      "source": "BSDMordellWeil4.lean",
+      "sha256": "8d2b4137f3188e1b209ac94c8d9acf85f2c32bcca98257fc9c84ec6cb2eebeaa"
+    },
+    {
+      "module": "BSDMordellWeil5",
+      "source": "BSDMordellWeil5.lean",
+      "sha256": "a503ae90e894617dbaa00c432b72320cfb7dadf7804b38c4fbebca220f7ba970"
+    },
+    {
+      "module": "BSDCMCurve",
+      "source": "BSDCMCurve.lean",
+      "sha256": "7948995c30d0a72e57eec9cf9b52a84e74128bf8037f432ee8257306c63cca49"
+    },
+    {
+      "module": "BSDMordellWeil6",
+      "source": "BSDMordellWeil6.lean",
+      "sha256": "4228081891783c11e0d8485678c54ff6a215e721e5ebeab76c0ad9f14c6e6268"
+    },
+    {
+      "module": "BSDMordellWeil7",
+      "source": "BSDMordellWeil7.lean",
+      "sha256": "e249b3968a89831b600f72d5807f96d57173bb4623858e87d9349560f0a7e4af"
+    },
+    {
+      "module": "BSDShortDyadic",
+      "source": "BSDShortDyadic.lean",
+      "sha256": "c7c6df198987622e02fde0a3097481e44463bfd5f01101a572a93a3a1566a685"
+    },
+    {
+      "module": "BSDShortOrder",
+      "source": "BSDShortOrder.lean",
+      "sha256": "252178c7ddfd08cbb610978e528b00a9872f4ce9e116f5fbb85ae38f77098077"
+    },
+    {
+      "module": "BSDTrianglePoint",
+      "source": "BSDTrianglePoint.lean",
+      "sha256": "71035ffabcd78b1df388e1753b13a4a415d641af9f20484e1166cddcd1d40dd6"
+    },
+    {
+      "module": "BSDTriangleRank",
+      "source": "BSDTriangleRank.lean",
+      "sha256": "67dd09244a8b359e45cb39dc1e63d5253f26668f3fb291c14d2e11d2b087ae10"
+    },
+    {
+      "module": "BSDReductionPoints",
+      "source": "BSDReductionPoints.lean",
+      "sha256": "012fe166f6c9978520cf1e1f8748116cb46419a24f219cfbb99f69440e170ba7"
+    },
+    {
+      "module": "BSDReductionSaturation",
+      "source": "BSDReductionSaturation.lean",
+      "sha256": "d709abecd8884c20dcd2529ae7dde5e52d0133bd66d5aa91ad878800c95a36d8"
+    },
+    {
+      "module": "BSDEvaluationMatrix",
+      "source": "BSDEvaluationMatrix.lean",
+      "sha256": "8946d1bde932cfed9cd9b02ff95a25f25ca8fd3f24fa082f782e59bbef117447"
+    },
+    {
+      "module": "BSDCMResults",
+      "source": "BSDCMResults.lean",
+      "sha256": "ef5e38e7e1537dc0f6f1a8e8ef28e370ccb73428902fb7ec6699cc1bb0755c3f"
+    }
+  ],
+  "audits": [
+    "BSDComplexMultiplication.even_rank_CM",
+    "BSDComplexMultiplication.two_le_rank_of_triangle",
+    "BSDComplexMultiplication.triangle_order_two",
+    "BSDComplexMultiplication.gaussian_rank_five",
+    "ShortDyadic.rank_of_triangle",
+    "ShortDyadic.infinite_order",
+    "BSDReductionPoints.saturated_of_independent_images",
+    "BSDReductionPoints.regular_of_coprime_torsion"
+  ],
+  "target": "BSDComplexMultiplication.triangle_order_two",
+  "mordell_weil_blob": "2eab217b676924dd5132d9b52386488dbb81d207"
+}
